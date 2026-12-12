@@ -5,13 +5,13 @@
 class Listo < Formula
   desc "Command-line tool for the Listo Delivery API"
   homepage "https://docs.listo.delivery/en/guides/cli"
-  version "0.2.0"
+  version "0.3.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/listo-delivery/listo-cli/releases/download/v0.2.0/listo_darwin_amd64.tar.gz"
-      sha256 "6e7ce63040a974c33dd00fc368a3b6c284c0260be606553862f5a3bd676c2f41"
+      url "https://github.com/listo-delivery/listo-cli/releases/download/v0.3.0/listo_darwin_amd64.tar.gz"
+      sha256 "8717a495b5d3b09076ac6faccf4cd96621840d049a3155c9e9d44e272000f610"
 
       define_method(:install) do
         bin.install "listo"
@@ -21,8 +21,8 @@ class Listo < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/listo-delivery/listo-cli/releases/download/v0.2.0/listo_darwin_arm64.tar.gz"
-      sha256 "7ee841a0654d2b2f18b34a2a8e776f5278cd10d63dbdf3cfe2277556535e9b3a"
+      url "https://github.com/listo-delivery/listo-cli/releases/download/v0.3.0/listo_darwin_arm64.tar.gz"
+      sha256 "b99fe86fd398977e2047736e1ef9aecb40cc29ded693004e73ddbc671fa1d291"
 
       define_method(:install) do
         bin.install "listo"
@@ -35,8 +35,8 @@ class Listo < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/listo-delivery/listo-cli/releases/download/v0.2.0/listo_linux_amd64.tar.gz"
-      sha256 "456f66c3998204839b2acc9658a39aee938494e228adf0f009727805c384ce50"
+      url "https://github.com/listo-delivery/listo-cli/releases/download/v0.3.0/listo_linux_amd64.tar.gz"
+      sha256 "7e6f65bcc1e12a47f98db13f900d4dd47892ea78b8e522dd9568c98becf27886"
       define_method(:install) do
         bin.install "listo"
         (bash_completion/"listo").write Utils.safe_popen_read(bin/"listo", "completion", "bash")
@@ -45,8 +45,8 @@ class Listo < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/listo-delivery/listo-cli/releases/download/v0.2.0/listo_linux_arm64.tar.gz"
-      sha256 "41809737c8a1354edd3bdf6b5d313b1189fa9854ee5b057bb6799d2a84f632b9"
+      url "https://github.com/listo-delivery/listo-cli/releases/download/v0.3.0/listo_linux_arm64.tar.gz"
+      sha256 "bc995d168391ad227b3243f1c4294b6e4c8dca60c9042ca3ded1f1681fd13bf0"
       define_method(:install) do
         bin.install "listo"
         (bash_completion/"listo").write Utils.safe_popen_read(bin/"listo", "completion", "bash")
